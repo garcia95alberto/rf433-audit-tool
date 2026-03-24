@@ -31,6 +31,3 @@ python gui.py
 - gui.py: interfaz gráfica
 - ejemplos/: datos de prueba
 - resultados/: salida
-
-## Licencia
-MIT
